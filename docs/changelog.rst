@@ -3,6 +3,27 @@ Changelog
 
 .. towncrier release notes start
 
+.. _release-1-19-3:
+
+1.19.3 (2026-12-14)
+-------------------
+
+.. _release-1-19-3-performance:
+
+Performance
+~~~~~~~~~~~
+
+- Reduce package import and CLI help startup time on Python 3.15 by deferring imports until needed (:pr:`326`) by
+  :user:`gaborbernat`. (#326)
+
+.. _release-1-19-3-packaging:
+
+Packaging
+~~~~~~~~~
+
+- Distribution packagers can set ``PYTHON_SBOM_DISABLE=1`` to build wheels without installing ``python-sbom``
+  (:pr:`340`) by :user:`gaborbernat`.
+
 .. _release-1-19-2:
 
 1.19.2 (2026-11-18)
